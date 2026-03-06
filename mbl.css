@@ -1,0 +1,54 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+#here-mbl {
+      justify-self: center;
+    font-family: garamond;
+    margin: 70px;
+}
+.container h5{
+    font-weight: bold;
+}
+
+ @media only screen and (max-width:900px){
+ #here-mbl{
+        justify-self: center;
+        width: 90%;
+    }
+}
+ @media only screen and (max-width:575px)  {
+    .container h5{
+        justify-self: center;
+        padding: 5px;
+    }
+    .container li{
+        justify-self: center;
+    }
+    .mbl3-pic{
+        width: 250px;
+    }
+
+
+}
+@media only screen and (max-width:991px)  {
+    .container h5{
+        justify-self: center;
+    }
+     .container li{
+        justify-self: center;
+    }
+ }
+ @media only screen and (min-width:992px)  {
+    .container h5{
+        justify-self: center;
+        padding: 5px;
+    }
+      .container li{
+        padding: 3px;
+    }
+    
+    
+
+ }
